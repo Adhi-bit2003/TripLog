@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact</title>
+</head>
+<body style="background-color: teal;">
+    <div class="contact">
+    <h1>Contact Details</h1>
+    <fieldset style="background-color: lightblue; font-size: x-large; color: teal;">
+        <table>
+        <tr>
+        <td><label for="name">Name:</label></td>
+        <td><input type="text" id="name" name="name" placeholder="Enter your Name" required></td>
+        </tr>
+        <tr>
+            <td><label for="email">Email:</label></td>
+            <td><input type="email" id="email" name="email" placeholder="Enter your Email" required></td>
+        </tr>
+        <tr>
+            <td><label for="age">Age:</label></td>
+            <td><input type="number" id="age" name="age" min="18" required placeholder="Enter your Age"></td>
+        </tr>
+        <tr>
+            <td><label for="phone">Mobile No:</label></td>
+            <td><input type="number" id="phone" name="phone" pattern="^[0-9]{3}-[0-9]{3}-[0-9]{4}$" required placeholder="999-999-9999" autocomplete="off"></td>
+        </tr>
+        </table>
+        <br>
+        <button type="submit">SUBMIT</button>
+        <button type="reset">RESET</button>
+    </fieldset>
+    </div>
+</body>
+</html>
